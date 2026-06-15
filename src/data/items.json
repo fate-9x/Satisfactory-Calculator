@@ -1,0 +1,60 @@
+[
+  { "id": "iron_ore", "name": "Iron Ore", "isFluid": false, "isRaw": true, "unlockTier": 0 },
+  { "id": "copper_ore", "name": "Copper Ore", "isFluid": false, "isRaw": true, "unlockTier": 0 },
+  { "id": "limestone", "name": "Limestone", "isFluid": false, "isRaw": true, "unlockTier": 0 },
+  { "id": "coal", "name": "Coal", "isFluid": false, "isRaw": true, "unlockTier": 2 },
+  { "id": "caterium_ore", "name": "Caterium Ore", "isFluid": false, "isRaw": true, "unlockTier": 3 },
+  { "id": "crude_oil", "name": "Crude Oil", "isFluid": true, "isRaw": true, "unlockTier": 5 },
+  { "id": "water", "name": "Water", "isFluid": true, "isRaw": true, "unlockTier": 5 },
+  { "id": "raw_quartz", "name": "Raw Quartz", "isFluid": false, "isRaw": true, "unlockTier": 6 },
+  { "id": "sulfur", "name": "Sulfur", "isFluid": false, "isRaw": true, "unlockTier": 6 },
+  { "id": "bauxite", "name": "Bauxite", "isFluid": false, "isRaw": true, "unlockTier": 7 },
+  { "id": "uranium", "name": "Uranium", "isFluid": false, "isRaw": true, "unlockTier": 8 },
+  { "id": "nitrogen_gas", "name": "Nitrogen Gas", "isFluid": true, "isRaw": true, "unlockTier": 7 },
+
+  { "id": "iron_ingot", "name": "Iron Ingot", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+  { "id": "iron_plate", "name": "Iron Plate", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+  { "id": "iron_rod", "name": "Iron Rod", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+  { "id": "screw", "name": "Screw", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+  { "id": "reinforced_iron_plate", "name": "Reinforced Iron Plate", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+
+  { "id": "copper_ingot", "name": "Copper Ingot", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+  { "id": "wire", "name": "Wire", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+  { "id": "cable", "name": "Cable", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+  { "id": "copper_sheet", "name": "Copper Sheet", "isFluid": false, "isRaw": false, "unlockTier": 1 },
+
+  { "id": "caterium_ingot", "name": "Caterium Ingot", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+  { "id": "quickwire", "name": "Quickwire", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+
+  { "id": "concrete", "name": "Concrete", "isFluid": false, "isRaw": false, "unlockTier": 0 },
+
+  { "id": "steel_ingot", "name": "Steel Ingot", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+  { "id": "steel_beam", "name": "Steel Beam", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+  { "id": "steel_pipe", "name": "Steel Pipe", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+
+  { "id": "rotor", "name": "Rotor", "isFluid": false, "isRaw": false, "unlockTier": 2 },
+  { "id": "stator", "name": "Stator", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+  { "id": "motor", "name": "Motor", "isFluid": false, "isRaw": false, "unlockTier": 4 },
+
+  { "id": "modular_frame", "name": "Modular Frame", "isFluid": false, "isRaw": false, "unlockTier": 2 },
+  { "id": "encased_industrial_beam", "name": "Encased Industrial Beam", "isFluid": false, "isRaw": false, "unlockTier": 4 },
+  { "id": "heavy_modular_frame", "name": "Heavy Modular Frame", "isFluid": false, "isRaw": false, "unlockTier": 4 },
+
+  { "id": "smart_plating", "name": "Smart Plating", "isFluid": false, "isRaw": false, "unlockTier": 2 },
+  { "id": "versatile_framework", "name": "Versatile Framework", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+  { "id": "automated_wiring", "name": "Automated Wiring", "isFluid": false, "isRaw": false, "unlockTier": 3 },
+
+  { "id": "plastic", "name": "Plastic", "isFluid": false, "isRaw": false, "unlockTier": 5 },
+  { "id": "rubber", "name": "Rubber", "isFluid": false, "isRaw": false, "unlockTier": 5 },
+  { "id": "heavy_oil_residue", "name": "Heavy Oil Residue", "isFluid": true, "isRaw": false, "unlockTier": 5 },
+  { "id": "fuel", "name": "Fuel", "isFluid": true, "isRaw": false, "unlockTier": 5 },
+  { "id": "polymer_resin", "name": "Polymer Resin", "isFluid": true, "isRaw": false, "unlockTier": 5 },
+
+  { "id": "circuit_board", "name": "Circuit Board", "isFluid": false, "isRaw": false, "unlockTier": 1 },
+  { "id": "computer", "name": "Computer", "isFluid": false, "isRaw": false, "unlockTier": 4 },
+
+  { "id": "alumina_solution", "name": "Alumina Solution", "isFluid": true, "isRaw": false, "unlockTier": 7 },
+  { "id": "aluminum_scrap", "name": "Aluminum Scrap", "isFluid": false, "isRaw": false, "unlockTier": 7 },
+  { "id": "aluminum_ingot", "name": "Aluminum Ingot", "isFluid": false, "isRaw": false, "unlockTier": 7 },
+  { "id": "silica", "name": "Silica", "isFluid": false, "isRaw": false, "unlockTier": 7 }
+]

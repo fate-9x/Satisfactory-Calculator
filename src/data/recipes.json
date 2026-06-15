@@ -1,0 +1,335 @@
+[
+  {
+    "id": "iron_ingot",
+    "product": "iron_ingot",
+    "building": "smelter",
+    "inputs": [ { "item": "iron_ore", "perMin": 30 } ],
+    "outputs": [ { "item": "iron_ingot", "perMin": 30 } ],
+    "unlockTier": 0
+  },
+  {
+    "id": "iron_plate",
+    "product": "iron_plate",
+    "building": "constructor",
+    "inputs": [ { "item": "iron_ingot", "perMin": 30 } ],
+    "outputs": [ { "item": "iron_plate", "perMin": 20 } ],
+    "unlockTier": 0
+  },
+  {
+    "id": "iron_rod",
+    "product": "iron_rod",
+    "building": "constructor",
+    "inputs": [ { "item": "iron_ingot", "perMin": 15 } ],
+    "outputs": [ { "item": "iron_rod", "perMin": 15 } ],
+    "unlockTier": 0
+  },
+  {
+    "id": "screw",
+    "product": "screw",
+    "building": "constructor",
+    "inputs": [ { "item": "iron_rod", "perMin": 10 } ],
+    "outputs": [ { "item": "screw", "perMin": 40 } ],
+    "unlockTier": 0
+  },
+  {
+    "id": "reinforced_iron_plate",
+    "product": "reinforced_iron_plate",
+    "building": "assembler",
+    "inputs": [
+      { "item": "iron_plate", "perMin": 30 },
+      { "item": "screw", "perMin": 60 }
+    ],
+    "outputs": [ { "item": "reinforced_iron_plate", "perMin": 5 } ],
+    "unlockTier": 0
+  },
+
+  {
+    "id": "copper_ingot",
+    "product": "copper_ingot",
+    "building": "smelter",
+    "inputs": [ { "item": "copper_ore", "perMin": 30 } ],
+    "outputs": [ { "item": "copper_ingot", "perMin": 30 } ],
+    "unlockTier": 0
+  },
+  {
+    "id": "wire",
+    "product": "wire",
+    "building": "constructor",
+    "inputs": [ { "item": "copper_ingot", "perMin": 15 } ],
+    "outputs": [ { "item": "wire", "perMin": 30 } ],
+    "unlockTier": 0
+  },
+  {
+    "id": "cable",
+    "product": "cable",
+    "building": "constructor",
+    "inputs": [ { "item": "wire", "perMin": 60 } ],
+    "outputs": [ { "item": "cable", "perMin": 30 } ],
+    "unlockTier": 0
+  },
+  {
+    "id": "copper_sheet",
+    "product": "copper_sheet",
+    "building": "constructor",
+    "inputs": [ { "item": "copper_ingot", "perMin": 20 } ],
+    "outputs": [ { "item": "copper_sheet", "perMin": 10 } ],
+    "unlockTier": 1
+  },
+
+  {
+    "id": "caterium_ingot",
+    "product": "caterium_ingot",
+    "building": "smelter",
+    "inputs": [ { "item": "caterium_ore", "perMin": 45 } ],
+    "outputs": [ { "item": "caterium_ingot", "perMin": 15 } ],
+    "unlockTier": 3
+  },
+  {
+    "id": "quickwire",
+    "product": "quickwire",
+    "building": "constructor",
+    "inputs": [ { "item": "caterium_ingot", "perMin": 12 } ],
+    "outputs": [ { "item": "quickwire", "perMin": 60 } ],
+    "unlockTier": 3
+  },
+
+  {
+    "id": "concrete",
+    "product": "concrete",
+    "building": "constructor",
+    "inputs": [ { "item": "limestone", "perMin": 45 } ],
+    "outputs": [ { "item": "concrete", "perMin": 15 } ],
+    "unlockTier": 0
+  },
+
+  {
+    "id": "steel_ingot",
+    "product": "steel_ingot",
+    "building": "foundry",
+    "inputs": [
+      { "item": "iron_ore", "perMin": 45 },
+      { "item": "coal", "perMin": 45 }
+    ],
+    "outputs": [ { "item": "steel_ingot", "perMin": 45 } ],
+    "unlockTier": 3
+  },
+  {
+    "id": "steel_beam",
+    "product": "steel_beam",
+    "building": "constructor",
+    "inputs": [ { "item": "steel_ingot", "perMin": 60 } ],
+    "outputs": [ { "item": "steel_beam", "perMin": 15 } ],
+    "unlockTier": 3
+  },
+  {
+    "id": "steel_pipe",
+    "product": "steel_pipe",
+    "building": "constructor",
+    "inputs": [ { "item": "steel_ingot", "perMin": 30 } ],
+    "outputs": [ { "item": "steel_pipe", "perMin": 20 } ],
+    "unlockTier": 3
+  },
+
+  {
+    "id": "rotor",
+    "product": "rotor",
+    "building": "assembler",
+    "inputs": [
+      { "item": "iron_rod", "perMin": 20 },
+      { "item": "screw", "perMin": 100 }
+    ],
+    "outputs": [ { "item": "rotor", "perMin": 4 } ],
+    "unlockTier": 2
+  },
+  {
+    "id": "stator",
+    "product": "stator",
+    "building": "assembler",
+    "inputs": [
+      { "item": "steel_pipe", "perMin": 15 },
+      { "item": "wire", "perMin": 40 }
+    ],
+    "outputs": [ { "item": "stator", "perMin": 5 } ],
+    "unlockTier": 3
+  },
+  {
+    "id": "modular_frame",
+    "product": "modular_frame",
+    "building": "assembler",
+    "inputs": [
+      { "item": "reinforced_iron_plate", "perMin": 3 },
+      { "item": "iron_rod", "perMin": 12 }
+    ],
+    "outputs": [ { "item": "modular_frame", "perMin": 2 } ],
+    "unlockTier": 2
+  },
+
+  {
+    "id": "smart_plating",
+    "product": "smart_plating",
+    "building": "assembler",
+    "inputs": [
+      { "item": "reinforced_iron_plate", "perMin": 2 },
+      { "item": "rotor", "perMin": 2 }
+    ],
+    "outputs": [ { "item": "smart_plating", "perMin": 2 } ],
+    "unlockTier": 2
+  },
+  {
+    "id": "versatile_framework",
+    "product": "versatile_framework",
+    "building": "assembler",
+    "inputs": [
+      { "item": "modular_frame", "perMin": 2.5 },
+      { "item": "steel_beam", "perMin": 15 }
+    ],
+    "outputs": [ { "item": "versatile_framework", "perMin": 5 } ],
+    "unlockTier": 3
+  },
+  {
+    "id": "automated_wiring",
+    "product": "automated_wiring",
+    "building": "assembler",
+    "inputs": [
+      { "item": "stator", "perMin": 2.5 },
+      { "item": "wire", "perMin": 50 }
+    ],
+    "outputs": [ { "item": "automated_wiring", "perMin": 2.5 } ],
+    "unlockTier": 3
+  },
+
+  {
+    "id": "motor",
+    "product": "motor",
+    "building": "assembler",
+    "inputs": [
+      { "item": "rotor", "perMin": 10 },
+      { "item": "stator", "perMin": 10 }
+    ],
+    "outputs": [ { "item": "motor", "perMin": 5 } ],
+    "unlockTier": 4
+  },
+
+  {
+    "id": "encased_industrial_beam",
+    "product": "encased_industrial_beam",
+    "building": "assembler",
+    "inputs": [
+      { "item": "steel_beam", "perMin": 36 },
+      { "item": "concrete", "perMin": 30 }
+    ],
+    "outputs": [ { "item": "encased_industrial_beam", "perMin": 6 } ],
+    "unlockTier": 4
+  },
+  {
+    "id": "heavy_modular_frame",
+    "product": "heavy_modular_frame",
+    "building": "manufacturer",
+    "inputs": [
+      { "item": "modular_frame", "perMin": 10 },
+      { "item": "steel_pipe", "perMin": 30 },
+      { "item": "encased_industrial_beam", "perMin": 10 },
+      { "item": "screw", "perMin": 180 }
+    ],
+    "outputs": [ { "item": "heavy_modular_frame", "perMin": 2 } ],
+    "unlockTier": 4
+  },
+
+  {
+    "id": "plastic",
+    "product": "plastic",
+    "building": "refinery",
+    "inputs": [ { "item": "crude_oil", "perMin": 30 } ],
+    "outputs": [
+      { "item": "plastic", "perMin": 20 },
+      { "item": "heavy_oil_residue", "perMin": 10 }
+    ],
+    "unlockTier": 5
+  },
+  {
+    "id": "rubber",
+    "product": "rubber",
+    "building": "refinery",
+    "inputs": [ { "item": "crude_oil", "perMin": 30 } ],
+    "outputs": [
+      { "item": "rubber", "perMin": 20 },
+      { "item": "heavy_oil_residue", "perMin": 20 }
+    ],
+    "unlockTier": 5
+  },
+  {
+    "id": "fuel",
+    "product": "fuel",
+    "building": "refinery",
+    "inputs": [ { "item": "crude_oil", "perMin": 60 } ],
+    "outputs": [
+      { "item": "fuel", "perMin": 40 },
+      { "item": "polymer_resin", "perMin": 30 }
+    ],
+    "unlockTier": 5
+  },
+
+  {
+    "id": "circuit_board",
+    "product": "circuit_board",
+    "building": "assembler",
+    "inputs": [
+      { "item": "copper_sheet", "perMin": 15 },
+      { "item": "plastic", "perMin": 7.5 }
+    ],
+    "outputs": [ { "item": "circuit_board", "perMin": 7.5 } ],
+    "unlockTier": 5
+  },
+  {
+    "id": "computer",
+    "product": "computer",
+    "building": "manufacturer",
+    "inputs": [
+      { "item": "circuit_board", "perMin": 25 },
+      { "item": "cable", "perMin": 22.5 },
+      { "item": "plastic", "perMin": 45 }
+    ],
+    "outputs": [ { "item": "computer", "perMin": 2.5 } ],
+    "unlockTier": 5
+  },
+
+  {
+    "id": "alumina_solution",
+    "product": "alumina_solution",
+    "building": "refinery",
+    "inputs": [
+      { "item": "bauxite", "perMin": 120 },
+      { "item": "water", "perMin": 180 }
+    ],
+    "outputs": [
+      { "item": "alumina_solution", "perMin": 120 },
+      { "item": "silica", "perMin": 50 }
+    ],
+    "unlockTier": 7
+  },
+  {
+    "id": "aluminum_scrap",
+    "product": "aluminum_scrap",
+    "building": "refinery",
+    "inputs": [
+      { "item": "alumina_solution", "perMin": 240 },
+      { "item": "coal", "perMin": 150 }
+    ],
+    "outputs": [
+      { "item": "aluminum_scrap", "perMin": 360 },
+      { "item": "water", "perMin": 120 }
+    ],
+    "unlockTier": 7
+  },
+  {
+    "id": "aluminum_ingot",
+    "product": "aluminum_ingot",
+    "building": "foundry",
+    "inputs": [
+      { "item": "aluminum_scrap", "perMin": 90 },
+      { "item": "silica", "perMin": 75 }
+    ],
+    "outputs": [ { "item": "aluminum_ingot", "perMin": 60 } ],
+    "unlockTier": 7
+  }
+]

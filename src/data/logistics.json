@@ -1,0 +1,20 @@
+{
+  "belts": [
+    { "mk": 1, "capacityPerMin": 60, "unlockTier": 0 },
+    { "mk": 2, "capacityPerMin": 120, "unlockTier": 2 },
+    { "mk": 3, "capacityPerMin": 270, "unlockTier": 4 },
+    { "mk": 4, "capacityPerMin": 480, "unlockTier": 6 },
+    { "mk": 5, "capacityPerMin": 780, "unlockTier": 8 }
+  ],
+  "pipes": [
+    { "mk": 1, "capacityPerMin": 300, "unlockTier": 5 },
+    { "mk": 2, "capacityPerMin": 600, "unlockTier": 7 }
+  ],
+  "miners": [
+    { "id": "miner_mk1", "name": "Miner Mk.1", "unlockTier": 0, "normalRatePerMin": 60, "basePowerMW": 5 },
+    { "id": "miner_mk2", "name": "Miner Mk.2", "unlockTier": 4, "normalRatePerMin": 120, "basePowerMW": 12 },
+    { "id": "miner_mk3", "name": "Miner Mk.3", "unlockTier": 7, "normalRatePerMin": 240, "basePowerMW": 30 }
+  ],
+  "splitterUnlockTier": 0,
+  "overclockPowerExponent": 1.321928
+}

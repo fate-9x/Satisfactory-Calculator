@@ -1,0 +1,13 @@
+[
+  { "id": "smelter", "name": "Smelter", "basePowerMW": 4, "isFluidCapable": false, "unlockTier": 0 },
+  { "id": "constructor", "name": "Constructor", "basePowerMW": 4, "isFluidCapable": false, "unlockTier": 0 },
+  { "id": "assembler", "name": "Assembler", "basePowerMW": 15, "isFluidCapable": false, "unlockTier": 0 },
+  { "id": "foundry", "name": "Foundry", "basePowerMW": 16, "isFluidCapable": false, "unlockTier": 3 },
+  { "id": "manufacturer", "name": "Manufacturer", "basePowerMW": 55, "isFluidCapable": false, "unlockTier": 4 },
+  { "id": "refinery", "name": "Refinery", "basePowerMW": 30, "isFluidCapable": true, "unlockTier": 5 },
+  { "id": "packager", "name": "Packager", "basePowerMW": 10, "isFluidCapable": true, "unlockTier": 5 },
+  { "id": "blender", "name": "Blender", "basePowerMW": 75, "isFluidCapable": true, "unlockTier": 7 },
+  { "id": "water_extractor", "name": "Water Extractor", "basePowerMW": 20, "isFluidCapable": true, "unlockTier": 5 },
+  { "id": "oil_extractor", "name": "Oil Extractor", "basePowerMW": 40, "isFluidCapable": true, "unlockTier": 5 },
+  { "id": "miner", "name": "Miner", "basePowerMW": 5, "isFluidCapable": false, "unlockTier": 0 }
+]
